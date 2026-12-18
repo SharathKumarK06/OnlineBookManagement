@@ -112,7 +112,7 @@ class OnlineBookManagment:
             return
         try:
             self.cursor.execute(query)
-            self.cursor.fetchall()
+            print(self.cursor.fetchall())
         except Exception as e:
             print("Error", e)
 
